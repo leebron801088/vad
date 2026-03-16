@@ -1,0 +1,110 @@
+seed: 42
+device: cpu
+output_dir: outputs/ablation_event_evolution
+
+dry_run:
+  max_batches: 2
+  train_videos: 2
+  train_clips_per_video: 2
+  eval_videos: 4
+  eval_clips_per_video: 2
+
+dataset:
+  name: shanghaitech
+  root: /path/to/shanghaitech
+  input_type: features
+  train_split_file: data/splits/train_manifest.json
+  test_split_file: data/splits/test_manifest.json
+  clip_len: 8
+  stride: 4
+  num_frames: 8
+  sampling_rate: 1
+  feature_dim: 512
+  image_size: 224
+  max_train_clips_per_video: null
+  max_test_clips_per_video: null
+  transforms:
+    image_size: 224
+    mean: [0.48145466, 0.4578275, 0.40821073]
+    std: [0.26862954, 0.26130258, 0.27577711]
+
+text:
+  normal_prompts: data/prompts/normal_prompts.txt
+  abnormal_prompts: data/prompts/abnormal_prompts.txt
+  cache_features: true
+
+model:
+  clip:
+    backend: dummy
+    model_name: ViT-B-32
+    pretrained: null
+    embed_dim: 512
+    freeze_visual: true
+    freeze_text: true
+  temporal:
+    type: transformer
+    num_layers: 2
+    num_heads: 8
+    dropout: 0.1
+    max_len: 64
+  manifold:
+    enabled: true
+    method: weighted_anchor_reconstruction
+    k: 3
+    temperature: 0.07
+  scoring:
+    topk: 3
+    soft_topk_temperature: 0.07
+    alpha: 1.0
+    beta: 0.5
+    gamma: 0.25
+    delta: 0.0
+
+losses:
+  contrastive:
+    enabled: true
+    weight: 1.0
+    temperature: 0.07
+  soft_topk:
+    enabled: true
+    weight: 0.5
+    temperature: 0.07
+  abnormal_repulsion:
+    enabled: true
+    weight: 0.2
+    margin: 0.1
+  manifold:
+    enabled: true
+    weight: 0.1
+    laplacian_weight: 0.1
+  temporal_consistency:
+    enabled: false
+    weight: 0.0
+    branch_alignment_weight: 0.5
+
+optimizer:
+  name: adamw
+  lr: 0.0001
+  weight_decay: 0.0001
+
+scheduler:
+  name: cosine
+  min_lr: 0.000001
+
+training:
+  epochs: 2
+  batch_size: 2
+  num_workers: 0
+  grad_clip_norm: 1.0
+  log_interval: 1
+
+evaluation:
+  batch_size: 2
+  num_workers: 0
+
+inference:
+  checkpoint: outputs/ablation_event_evolution/checkpoints/best.pt
+  output_path: outputs/ablation_event_evolution/inference/predictions.json
+
+logging:
+  tensorboard: false

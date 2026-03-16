@@ -1,0 +1,46 @@
+# normal_single_person
+a person is walking normally in a public area
+a pedestrian is moving at a normal speed
+a person is standing normally in the scene
+a person is passing through the scene normally
+a person is walking alone in a normal way
+a person is entering the scene normally
+a person is leaving the scene normally
+a person is moving without unusual behavior
+a person is walking along the road normally
+a person is strolling casually in the scene
+a person is waiting without unusual motion
+a person is moving naturally in the monitored area
+a person is walking at a usual pace
+a person is standing still for a short time
+a person is changing direction normally while walking
+a person is walking near the sidewalk normally
+a person is walking through the scene without anomaly
+
+# normal_multi_person
+people are walking normally on a street
+several people are walking calmly in the scene
+people are standing and waiting in a public place
+pedestrians are moving in an orderly manner
+a group of people is walking normally together
+pedestrians are dispersed naturally in the area
+people are behaving normally in a surveillance scene
+pedestrians are crossing the area in a normal way
+people are moving steadily in the environment
+people are walking without conflict or urgency
+normal crowd movement in a public environment
+people are interacting normally in the environment
+pedestrians are passing each other normally
+people are present in the scene without abnormal events
+
+# normal_scene
+normal pedestrian activity in a public place
+regular human activity in a surveillance video
+routine walking behavior in an outdoor scene
+ordinary pedestrian movement in the scene
+a calm and normal street scene
+normal activity in a campus surveillance scene
+normal activity in an outdoor surveillance scene
+normal activity in an urban surveillance scene
+everyday pedestrian behavior in a monitored space
+a normal surveillance event with pedestrians

@@ -1,0 +1,46 @@
+# abnormal_speed
+a person is running abnormally in a public area
+people are running in panic in the scene
+a person is moving at an unusually high speed
+a person is sprinting through the area abnormally
+irregular motion in a public area
+people are moving chaotically in the area
+people are scattering suddenly in panic
+
+# abnormal_interaction
+a person is chasing another person
+a person is being chased in the scene
+two people are fighting in a public area
+a violent interaction is happening in the scene
+a person is pushing another person aggressively
+a person is dragging another person
+an unusual interaction is happening between people
+a person is behaving aggressively in public
+
+# abnormal_object
+a bicycle appears in a pedestrian area
+a person is riding a bicycle in a restricted pedestrian area
+a motorcycle enters a pedestrian walkway
+a vehicle appears in a non-vehicle zone
+a car enters an area where pedestrians usually walk
+a person is riding abnormally through the scene
+
+# abnormal_region
+a person is entering a restricted area
+a person is crossing a barrier illegally
+a person is climbing in an unusual way
+a person is loitering suspiciously in the scene
+a suspicious event is happening in the surveillance scene
+a person is moving against the normal flow
+
+# abnormal_state
+a person falls suddenly to the ground
+a person is lying on the ground unexpectedly
+a person is crawling abnormally in the scene
+a crowd is gathering suddenly in an unusual way
+a person is collapsing unexpectedly
+an accident-like event is happening in the scene
+a dangerous event is happening in the monitored area
+abnormal human activity in the scene
+unexpected behavior in a surveillance environment
+a person is acting in a way that is not normal for the scene
