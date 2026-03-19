@@ -8,7 +8,7 @@ from pathlib import Path
 from src.vad.datasets import build_dataloaders, load_prompt_file
 from src.vad.engine import Evaluator
 from src.vad.models import build_model
-from src.vad.pipelines.train import resolve_device
+from src.vad.pipelines.train import apply_dry_run_overrides, resolve_device
 from src.vad.utils import load_checkpoint, load_config, seed_everything, setup_logger
 
 
@@ -27,10 +27,12 @@ def main() -> None:
 
     args = parse_args()
     config = load_config(args.config)
+    if args.dry_run:
+        config = apply_dry_run_overrides(config)
     seed_everything(int(config["seed"]))
     output_dir = Path(config["output_dir"])
     output_dir.mkdir(parents=True, exist_ok=True)
-    logger = setup_logger("vad.evaluate", output_dir=output_dir)
+    logger = setup_logger("vad.evaluate", output_dir=output_dir, overwrite=True)
 
     normal_prompts = load_prompt_file(config["text"]["normal_prompts"]).prompts
     abnormal_prompts = load_prompt_file(config["text"]["abnormal_prompts"]).prompts

@@ -14,7 +14,7 @@ except ImportError:  # pragma: no cover - optional at runtime.
         return iterable
 
 from src.vad.engine.trainer import move_batch_to_device
-from src.vad.utils import frame_level_auc
+from src.vad.utils import frame_level_auc, normalize_frame_scores, smooth_frame_scores
 
 
 class Evaluator:
@@ -38,6 +38,10 @@ class Evaluator:
         clip_scores: list[float] = []
         clip_normality: list[float] = []
         clip_manifold: list[float] = []
+        clip_boundary_residual: list[float] = []
+        clip_boundary_overflow: list[float] = []
+        clip_transport: list[float] = []
+        clip_chart_switch: list[float] = []
 
         with torch.no_grad():
             for batch_index, batch in enumerate(tqdm(loader, desc="eval", leave=False)):
@@ -55,6 +59,10 @@ class Evaluator:
                 clip_scores.extend(outputs["clip_anomaly_score"].detach().cpu().tolist())
                 clip_normality.extend(outputs["clip_normality_score"].detach().cpu().tolist())
                 clip_manifold.extend(outputs["clip_manifold_residual"].detach().cpu().tolist())
+                clip_boundary_residual.extend(outputs["clip_boundary_residual"].detach().cpu().tolist())
+                clip_boundary_overflow.extend(outputs["clip_boundary_overflow"].detach().cpu().tolist())
+                clip_transport.extend(outputs["clip_transport_error"].detach().cpu().tolist())
+                clip_chart_switch.extend(outputs["clip_chart_switch"].detach().cpu().tolist())
 
                 video_ids = batch["video_id"]
                 for item_index, video_id in enumerate(video_ids):
@@ -72,11 +80,20 @@ class Evaluator:
                     storage[video_id]["counts"][indices] += 1.0
                     storage[video_id]["labels"][indices] = frame_labels[item_index][mask]
 
+        eval_cfg = self.model.config.get("evaluation", {})
+        smooth_window = int(eval_cfg.get("smooth_window", 1))
+        normalize_per_video = bool(eval_cfg.get("normalize_per_video", False))
+
         all_scores: list[np.ndarray] = []
         all_labels: list[np.ndarray] = []
         for item in storage.values():
             counts = np.maximum(item["counts"], 1.0)
-            all_scores.append(item["scores"] / counts)
+            scores = item["scores"] / counts
+            if smooth_window > 1:
+                scores = smooth_frame_scores(scores, smooth_window)
+            if normalize_per_video:
+                scores = normalize_frame_scores(scores)
+            all_scores.append(scores)
             all_labels.append(item["labels"])
 
         if all_scores:
@@ -86,10 +103,18 @@ class Evaluator:
             labels = np.zeros(0, dtype=np.float32)
             scores = np.zeros(0, dtype=np.float32)
 
+        mean_boundary_residual = float(np.mean(clip_boundary_residual)) if clip_boundary_residual else 0.0
+        mean_transport = float(np.mean(clip_transport)) if clip_transport else 0.0
         metrics = {
             "frame_auc": frame_level_auc(labels, scores),
             "mean_clip_anomaly_score": float(np.mean(clip_scores)) if clip_scores else 0.0,
             "mean_clip_normality_score": float(np.mean(clip_normality)) if clip_normality else 0.0,
             "mean_clip_manifold_residual": float(np.mean(clip_manifold)) if clip_manifold else 0.0,
+            "mean_clip_boundary_residual": mean_boundary_residual,
+            "mean_clip_boundary_overflow": float(np.mean(clip_boundary_overflow)) if clip_boundary_overflow else 0.0,
+            "mean_clip_transport_error": mean_transport,
+            "mean_clip_chart_switch": float(np.mean(clip_chart_switch)) if clip_chart_switch else 0.0,
+            "mean_clip_prototype_residual": mean_boundary_residual,
+            "mean_clip_prediction_error": mean_transport,
         }
         return metrics

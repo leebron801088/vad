@@ -38,9 +38,12 @@ model:
     backend: dummy
     model_name: ViT-B-32
     pretrained: null
-    embed_dim: 512
+    embed_dim: 128
     freeze_visual: true
     freeze_text: true
+  adapter:
+    hidden_dim: 256
+    dropout: 0.1
   temporal:
     type: event_evolution
     num_layers: 2
@@ -52,34 +55,81 @@ model:
     method: weighted_anchor_reconstruction
     k: 3
     temperature: 0.07
+  boundary:
+    num_charts: 4
+    tangent_dim: 24
+    assignment_temperature: 0.15
+    radius_init: 1.2
+    chart_momentum: 0.95
+    diversity_margin: 0.15
   scoring:
     topk: 3
     soft_topk_temperature: 0.07
-    alpha: 1.0
-    beta: 0.5
-    gamma: 0.25
-    delta: 0.1
+    alpha: 0.10
+    beta: 0.05
+    gamma: 0.05
+    delta: 0.10
+    eta: 1.10
+    theta: 0.80
+    iota: 0.70
+    kappa: 0.30
+    epsilon: 0.0
+    zeta: 0.0
 
 losses:
   contrastive:
-    enabled: true
+    enabled: false
     weight: 1.0
     temperature: 0.07
   soft_topk:
-    enabled: true
+    enabled: false
     weight: 0.5
     temperature: 0.07
+  normality:
+    enabled: true
+    weight: 0.25
+    token_weight: 0.5
+  separation:
+    enabled: true
+    weight: 0.25
+    margin: 0.2
+    token_weight: 0.5
+  boundary:
+    enabled: true
+    weight: 1.2
+    token_weight: 0.6
+    overflow_weight: 0.75
+    diversity_weight: 0.1
+    entropy_weight: 0.02
+  transport:
+    enabled: true
+    weight: 0.8
+    token_weight: 0.5
+    switch_weight: 0.25
+  prototype:
+    enabled: false
+    weight: 0.0
+    token_weight: 0.5
+    diversity_weight: 0.1
+  prediction:
+    enabled: false
+    weight: 0.0
+    token_weight: 0.5
+  anomaly_suppression:
+    enabled: true
+    weight: 0.10
+    token_weight: 0.5
   abnormal_repulsion:
     enabled: true
-    weight: 0.2
+    weight: 0.10
     margin: 0.1
   manifold:
     enabled: true
-    weight: 0.1
+    weight: 0.05
     laplacian_weight: 0.1
   temporal_consistency:
     enabled: true
-    weight: 0.1
+    weight: 0.05
     branch_alignment_weight: 0.5
 
 optimizer:
@@ -101,6 +151,8 @@ training:
 evaluation:
   batch_size: 2
   num_workers: 0
+  smooth_window: 3
+  normalize_per_video: true
 
 inference:
   checkpoint: outputs/base_run/checkpoints/best.pt
@@ -108,3 +160,4 @@ inference:
 
 logging:
   tensorboard: true
+  reset_output_dir: false

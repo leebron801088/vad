@@ -1,0 +1,965 @@
+[
+  {
+    "video_id": "01_0014",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/01_0014",
+    "num_frames": 265,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/01_0014.npy"
+  },
+  {
+    "video_id": "01_0015",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/01_0015",
+    "num_frames": 433,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/01_0015.npy"
+  },
+  {
+    "video_id": "01_0016",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/01_0016",
+    "num_frames": 337,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/01_0016.npy"
+  },
+  {
+    "video_id": "01_0025",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/01_0025",
+    "num_frames": 601,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/01_0025.npy"
+  },
+  {
+    "video_id": "01_0026",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/01_0026",
+    "num_frames": 505,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/01_0026.npy"
+  },
+  {
+    "video_id": "01_0027",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/01_0027",
+    "num_frames": 409,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/01_0027.npy"
+  },
+  {
+    "video_id": "01_0028",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/01_0028",
+    "num_frames": 457,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/01_0028.npy"
+  },
+  {
+    "video_id": "01_0029",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/01_0029",
+    "num_frames": 313,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/01_0029.npy"
+  },
+  {
+    "video_id": "01_0030",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/01_0030",
+    "num_frames": 409,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/01_0030.npy"
+  },
+  {
+    "video_id": "01_0051",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/01_0051",
+    "num_frames": 337,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/01_0051.npy"
+  },
+  {
+    "video_id": "01_0052",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/01_0052",
+    "num_frames": 337,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/01_0052.npy"
+  },
+  {
+    "video_id": "01_0053",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/01_0053",
+    "num_frames": 457,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/01_0053.npy"
+  },
+  {
+    "video_id": "01_0054",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/01_0054",
+    "num_frames": 577,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/01_0054.npy"
+  },
+  {
+    "video_id": "01_0055",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/01_0055",
+    "num_frames": 313,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/01_0055.npy"
+  },
+  {
+    "video_id": "01_0056",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/01_0056",
+    "num_frames": 529,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/01_0056.npy"
+  },
+  {
+    "video_id": "01_0063",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/01_0063",
+    "num_frames": 193,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/01_0063.npy"
+  },
+  {
+    "video_id": "01_0064",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/01_0064",
+    "num_frames": 289,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/01_0064.npy"
+  },
+  {
+    "video_id": "01_0073",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/01_0073",
+    "num_frames": 289,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/01_0073.npy"
+  },
+  {
+    "video_id": "01_0076",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/01_0076",
+    "num_frames": 265,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/01_0076.npy"
+  },
+  {
+    "video_id": "01_0129",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/01_0129",
+    "num_frames": 241,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/01_0129.npy"
+  },
+  {
+    "video_id": "01_0130",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/01_0130",
+    "num_frames": 337,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/01_0130.npy"
+  },
+  {
+    "video_id": "01_0131",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/01_0131",
+    "num_frames": 289,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/01_0131.npy"
+  },
+  {
+    "video_id": "01_0132",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/01_0132",
+    "num_frames": 265,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/01_0132.npy"
+  },
+  {
+    "video_id": "01_0133",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/01_0133",
+    "num_frames": 217,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/01_0133.npy"
+  },
+  {
+    "video_id": "01_0134",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/01_0134",
+    "num_frames": 433,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/01_0134.npy"
+  },
+  {
+    "video_id": "01_0135",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/01_0135",
+    "num_frames": 409,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/01_0135.npy"
+  },
+  {
+    "video_id": "01_0136",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/01_0136",
+    "num_frames": 529,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/01_0136.npy"
+  },
+  {
+    "video_id": "01_0138",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/01_0138",
+    "num_frames": 313,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/01_0138.npy"
+  },
+  {
+    "video_id": "01_0139",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/01_0139",
+    "num_frames": 217,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/01_0139.npy"
+  },
+  {
+    "video_id": "01_0140",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/01_0140",
+    "num_frames": 241,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/01_0140.npy"
+  },
+  {
+    "video_id": "01_0141",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/01_0141",
+    "num_frames": 313,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/01_0141.npy"
+  },
+  {
+    "video_id": "01_0162",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/01_0162",
+    "num_frames": 193,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/01_0162.npy"
+  },
+  {
+    "video_id": "01_0163",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/01_0163",
+    "num_frames": 265,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/01_0163.npy"
+  },
+  {
+    "video_id": "01_0177",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/01_0177",
+    "num_frames": 317,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/01_0177.npy"
+  },
+  {
+    "video_id": "02_0128",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/02_0128",
+    "num_frames": 457,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/02_0128.npy"
+  },
+  {
+    "video_id": "02_0161",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/02_0161",
+    "num_frames": 337,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/02_0161.npy"
+  },
+  {
+    "video_id": "02_0164",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/02_0164",
+    "num_frames": 361,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/02_0164.npy"
+  },
+  {
+    "video_id": "03_0031",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/03_0031",
+    "num_frames": 529,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/03_0031.npy"
+  },
+  {
+    "video_id": "03_0032",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/03_0032",
+    "num_frames": 409,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/03_0032.npy"
+  },
+  {
+    "video_id": "03_0033",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/03_0033",
+    "num_frames": 313,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/03_0033.npy"
+  },
+  {
+    "video_id": "03_0035",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/03_0035",
+    "num_frames": 385,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/03_0035.npy"
+  },
+  {
+    "video_id": "03_0036",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/03_0036",
+    "num_frames": 457,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/03_0036.npy"
+  },
+  {
+    "video_id": "03_0039",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/03_0039",
+    "num_frames": 481,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/03_0039.npy"
+  },
+  {
+    "video_id": "03_0041",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/03_0041",
+    "num_frames": 457,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/03_0041.npy"
+  },
+  {
+    "video_id": "03_0059",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/03_0059",
+    "num_frames": 433,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/03_0059.npy"
+  },
+  {
+    "video_id": "03_0060",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/03_0060",
+    "num_frames": 385,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/03_0060.npy"
+  },
+  {
+    "video_id": "03_0061",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/03_0061",
+    "num_frames": 241,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/03_0061.npy"
+  },
+  {
+    "video_id": "04_0001",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/04_0001",
+    "num_frames": 553,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/04_0001.npy"
+  },
+  {
+    "video_id": "04_0003",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/04_0003",
+    "num_frames": 937,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/04_0003.npy"
+  },
+  {
+    "video_id": "04_0004",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/04_0004",
+    "num_frames": 865,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/04_0004.npy"
+  },
+  {
+    "video_id": "04_0010",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/04_0010",
+    "num_frames": 505,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/04_0010.npy"
+  },
+  {
+    "video_id": "04_0011",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/04_0011",
+    "num_frames": 313,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/04_0011.npy"
+  },
+  {
+    "video_id": "04_0012",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/04_0012",
+    "num_frames": 361,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/04_0012.npy"
+  },
+  {
+    "video_id": "04_0013",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/04_0013",
+    "num_frames": 361,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/04_0013.npy"
+  },
+  {
+    "video_id": "04_0046",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/04_0046",
+    "num_frames": 529,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/04_0046.npy"
+  },
+  {
+    "video_id": "04_0050",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/04_0050",
+    "num_frames": 337,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/04_0050.npy"
+  },
+  {
+    "video_id": "05_0017",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/05_0017",
+    "num_frames": 433,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/05_0017.npy"
+  },
+  {
+    "video_id": "05_0018",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/05_0018",
+    "num_frames": 481,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/05_0018.npy"
+  },
+  {
+    "video_id": "05_0019",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/05_0019",
+    "num_frames": 649,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/05_0019.npy"
+  },
+  {
+    "video_id": "05_0020",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/05_0020",
+    "num_frames": 649,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/05_0020.npy"
+  },
+  {
+    "video_id": "05_0021",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/05_0021",
+    "num_frames": 409,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/05_0021.npy"
+  },
+  {
+    "video_id": "05_0022",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/05_0022",
+    "num_frames": 337,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/05_0022.npy"
+  },
+  {
+    "video_id": "05_0023",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/05_0023",
+    "num_frames": 769,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/05_0023.npy"
+  },
+  {
+    "video_id": "05_0024",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/05_0024",
+    "num_frames": 433,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/05_0024.npy"
+  },
+  {
+    "video_id": "06_0144",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/06_0144",
+    "num_frames": 241,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/06_0144.npy"
+  },
+  {
+    "video_id": "06_0145",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/06_0145",
+    "num_frames": 217,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/06_0145.npy"
+  },
+  {
+    "video_id": "06_0147",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/06_0147",
+    "num_frames": 265,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/06_0147.npy"
+  },
+  {
+    "video_id": "06_0150",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/06_0150",
+    "num_frames": 265,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/06_0150.npy"
+  },
+  {
+    "video_id": "06_0153",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/06_0153",
+    "num_frames": 217,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/06_0153.npy"
+  },
+  {
+    "video_id": "06_0155",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/06_0155",
+    "num_frames": 265,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/06_0155.npy"
+  },
+  {
+    "video_id": "07_0005",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/07_0005",
+    "num_frames": 409,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/07_0005.npy"
+  },
+  {
+    "video_id": "07_0006",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/07_0006",
+    "num_frames": 385,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/07_0006.npy"
+  },
+  {
+    "video_id": "07_0007",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/07_0007",
+    "num_frames": 481,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/07_0007.npy"
+  },
+  {
+    "video_id": "07_0008",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/07_0008",
+    "num_frames": 457,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/07_0008.npy"
+  },
+  {
+    "video_id": "07_0009",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/07_0009",
+    "num_frames": 313,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/07_0009.npy"
+  },
+  {
+    "video_id": "07_0047",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/07_0047",
+    "num_frames": 601,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/07_0047.npy"
+  },
+  {
+    "video_id": "07_0048",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/07_0048",
+    "num_frames": 241,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/07_0048.npy"
+  },
+  {
+    "video_id": "07_0049",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/07_0049",
+    "num_frames": 481,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/07_0049.npy"
+  },
+  {
+    "video_id": "08_0044",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/08_0044",
+    "num_frames": 313,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/08_0044.npy"
+  },
+  {
+    "video_id": "08_0058",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/08_0058",
+    "num_frames": 337,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/08_0058.npy"
+  },
+  {
+    "video_id": "08_0077",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/08_0077",
+    "num_frames": 457,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/08_0077.npy"
+  },
+  {
+    "video_id": "08_0078",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/08_0078",
+    "num_frames": 217,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/08_0078.npy"
+  },
+  {
+    "video_id": "08_0079",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/08_0079",
+    "num_frames": 241,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/08_0079.npy"
+  },
+  {
+    "video_id": "08_0080",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/08_0080",
+    "num_frames": 289,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/08_0080.npy"
+  },
+  {
+    "video_id": "08_0156",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/08_0156",
+    "num_frames": 337,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/08_0156.npy"
+  },
+  {
+    "video_id": "08_0157",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/08_0157",
+    "num_frames": 313,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/08_0157.npy"
+  },
+  {
+    "video_id": "08_0158",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/08_0158",
+    "num_frames": 337,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/08_0158.npy"
+  },
+  {
+    "video_id": "08_0159",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/08_0159",
+    "num_frames": 265,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/08_0159.npy"
+  },
+  {
+    "video_id": "08_0178",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/08_0178",
+    "num_frames": 265,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/08_0178.npy"
+  },
+  {
+    "video_id": "08_0179",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/08_0179",
+    "num_frames": 337,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/08_0179.npy"
+  },
+  {
+    "video_id": "09_0057",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/09_0057",
+    "num_frames": 361,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/09_0057.npy"
+  },
+  {
+    "video_id": "10_0037",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/10_0037",
+    "num_frames": 433,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/10_0037.npy"
+  },
+  {
+    "video_id": "10_0038",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/10_0038",
+    "num_frames": 241,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/10_0038.npy"
+  },
+  {
+    "video_id": "10_0042",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/10_0042",
+    "num_frames": 433,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/10_0042.npy"
+  },
+  {
+    "video_id": "10_0074",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/10_0074",
+    "num_frames": 601,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/10_0074.npy"
+  },
+  {
+    "video_id": "10_0075",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/10_0075",
+    "num_frames": 505,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/10_0075.npy"
+  },
+  {
+    "video_id": "11_0176",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/11_0176",
+    "num_frames": 337,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/11_0176.npy"
+  },
+  {
+    "video_id": "12_0142",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/12_0142",
+    "num_frames": 601,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/12_0142.npy"
+  },
+  {
+    "video_id": "12_0143",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/12_0143",
+    "num_frames": 265,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/12_0143.npy"
+  },
+  {
+    "video_id": "12_0148",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/12_0148",
+    "num_frames": 313,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/12_0148.npy"
+  },
+  {
+    "video_id": "12_0149",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/12_0149",
+    "num_frames": 241,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/12_0149.npy"
+  },
+  {
+    "video_id": "12_0151",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/12_0151",
+    "num_frames": 289,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/12_0151.npy"
+  },
+  {
+    "video_id": "12_0152",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/12_0152",
+    "num_frames": 361,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/12_0152.npy"
+  },
+  {
+    "video_id": "12_0154",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/12_0154",
+    "num_frames": 385,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/12_0154.npy"
+  },
+  {
+    "video_id": "12_0173",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/12_0173",
+    "num_frames": 217,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/12_0173.npy"
+  },
+  {
+    "video_id": "12_0174",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/12_0174",
+    "num_frames": 337,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/12_0174.npy"
+  },
+  {
+    "video_id": "12_0175",
+    "subset": "test",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/testing/frames/12_0175",
+    "num_frames": 265,
+    "is_normal": false,
+    "label_path": "/root/autodl-tmp/shanghaitech/testing/test_frame_mask/12_0175.npy"
+  }
+]

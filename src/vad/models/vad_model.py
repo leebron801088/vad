@@ -17,11 +17,12 @@ from .scoring import (
     pairwise_cosine_similarity,
     unified_anomaly_score,
 )
+from .stable_boundary import StableTangentBoundary
 from .temporal_transformer import TemporalTransformerEncoder
 
 
 class VideoAnomalyModel(nn.Module):
-    """Normal-only video anomaly detector with semantic manifold regularization."""
+    """Normal-only video anomaly detector with stable tangent-boundary modeling."""
 
     def __init__(
         self,
@@ -37,6 +38,17 @@ class VideoAnomalyModel(nn.Module):
         self.visual_encoder, self.text_encoder, embed_dim = build_clip_wrappers(config)
         feature_dim = int(config["dataset"]["feature_dim"])
         self.feature_adapter = nn.Identity() if feature_dim == embed_dim else nn.Linear(feature_dim, embed_dim)
+
+        adapter_cfg = config["model"].get("adapter", {})
+        adapter_hidden_dim = int(adapter_cfg.get("hidden_dim", embed_dim * 2))
+        adapter_dropout = float(adapter_cfg.get("dropout", 0.1))
+        self.video_adapter = nn.Sequential(
+            nn.LayerNorm(embed_dim),
+            nn.Linear(embed_dim, adapter_hidden_dim),
+            nn.GELU(),
+            nn.Dropout(adapter_dropout),
+            nn.Linear(adapter_hidden_dim, embed_dim),
+        )
 
         temporal_cfg = config["model"]["temporal"]
         temporal_type = temporal_cfg.get("type", "event_evolution")
@@ -65,6 +77,19 @@ class VideoAnomalyModel(nn.Module):
             k=int(manifold_cfg["k"]),
             temperature=float(manifold_cfg["temperature"]),
         )
+
+        boundary_cfg = config["model"].get("boundary", {})
+        tangent_dim = min(int(boundary_cfg.get("tangent_dim", max(4, embed_dim // 4))), embed_dim)
+        self.stable_boundary = StableTangentBoundary(
+            embed_dim=embed_dim,
+            num_charts=int(boundary_cfg.get("num_charts", 16)),
+            tangent_dim=tangent_dim,
+            assignment_temperature=float(boundary_cfg.get("assignment_temperature", 0.15)),
+            radius_init=float(boundary_cfg.get("radius_init", 1.0)),
+            chart_momentum=float(boundary_cfg.get("chart_momentum", 0.95)),
+            diversity_margin=float(boundary_cfg.get("diversity_margin", 0.15)),
+        )
+
         score_cfg = config["model"]["scoring"]
         self.scorer = SemanticScorer(
             topk=int(score_cfg["topk"]),
@@ -88,26 +113,27 @@ class VideoAnomalyModel(nn.Module):
         if cache_enabled and self._normal_text_features.numel() > 0 and not force:
             return
 
-        with torch.set_grad_enabled(self.training and not all(not p.requires_grad for p in self.text_encoder.parameters())):
-            normal = self.text_encoder.encode_prompts(self.normal_prompts, device=self.device)
-            abnormal = self.text_encoder.encode_prompts(self.abnormal_prompts, device=self.device)
-        normal = F.normalize(normal, dim=-1) if normal.numel() > 0 else normal
-        abnormal = F.normalize(abnormal, dim=-1) if abnormal.numel() > 0 else abnormal
         if cache_enabled:
-            self._normal_text_features = normal
-            self._abnormal_text_features = abnormal
+            with torch.no_grad():
+                normal = self.text_encoder.encode_prompts(self.normal_prompts, device=self.device)
+                abnormal = self.text_encoder.encode_prompts(self.abnormal_prompts, device=self.device)
         else:
-            self._normal_text_features = normal
-            self._abnormal_text_features = abnormal
+            with torch.set_grad_enabled(self.training and any(p.requires_grad for p in self.text_encoder.parameters())):
+                normal = self.text_encoder.encode_prompts(self.normal_prompts, device=self.device)
+                abnormal = self.text_encoder.encode_prompts(self.abnormal_prompts, device=self.device)
+
+        self._normal_text_features = F.normalize(normal, dim=-1) if normal.numel() > 0 else normal
+        self._abnormal_text_features = F.normalize(abnormal, dim=-1) if abnormal.numel() > 0 else abnormal
 
     def encode_video(self, clip: torch.Tensor, input_type: str) -> torch.Tensor:
-        """Encode either raw frames or pre-extracted features into CLIP-aligned embeddings."""
+        """Encode either raw frames or pre-extracted features into adapted embeddings."""
 
         if input_type == "frames":
             encoded = self.visual_encoder(clip)
         else:
             encoded = self.feature_adapter(clip)
-        return F.normalize(encoded, dim=-1)
+        adapted = encoded + self.video_adapter(encoded)
+        return F.normalize(adapted, dim=-1)
 
     def _normalize_input_type(self, input_type: Any) -> str:
         if isinstance(input_type, str):
@@ -143,39 +169,62 @@ class VideoAnomalyModel(nn.Module):
 
         token_manifold = self.manifold(flat_tokens, self._normal_text_features)
         pooled_manifold = self.manifold(pooled_video, self._normal_text_features)
+        boundary_outputs = self.stable_boundary(token_features, valid_mask=valid_mask)
+
         token_abnormality = abnormal_similarity_score(token_abnormal_similarity, k=1).reshape(batch_size, clip_len)
         clip_abnormality = abnormal_similarity_score(pooled_abnormal_similarity, k=1)
         token_normality = token_scores["normality_score"].reshape(batch_size, clip_len)
-        evolution_token_score = temporal_outputs["token_evolution_score"]
+        clip_normality = clip_scores["normality_score"]
+        token_manifold_residual = token_manifold.residual.reshape(batch_size, clip_len)
+        clip_manifold_residual = pooled_manifold.residual
+        token_evolution_score = temporal_outputs["token_evolution_score"]
+        clip_evolution_score = temporal_outputs["evolution_score"]
 
         score_cfg = self.config["model"]["scoring"]
         token_anomaly_score = unified_anomaly_score(
             normality=token_normality,
             abnormality=token_abnormality,
-            manifold_residual=token_manifold.residual.reshape(batch_size, clip_len),
-            evolution_score=evolution_token_score,
-            alpha=float(score_cfg["alpha"]),
-            beta=float(score_cfg["beta"]),
-            gamma=float(score_cfg["gamma"]),
+            manifold_residual=token_manifold_residual,
+            evolution_score=token_evolution_score,
+            alpha=float(score_cfg.get("alpha", 0.0)),
+            beta=float(score_cfg.get("beta", 0.0)),
+            gamma=float(score_cfg.get("gamma", 0.0)),
             delta=float(score_cfg.get("delta", 0.0)),
+            boundary_residual=boundary_outputs.token_boundary_residual,
+            boundary_overflow=boundary_outputs.token_boundary_overflow,
+            transport_error=boundary_outputs.token_transport_error,
+            chart_switch=boundary_outputs.token_chart_switch,
+            eta=float(score_cfg.get("eta", 0.0)),
+            theta=float(score_cfg.get("theta", 0.0)),
+            iota=float(score_cfg.get("iota", 0.0)),
+            kappa=float(score_cfg.get("kappa", 0.0)),
         )
 
         if valid_mask is None:
-            clip_anomaly_score = token_anomaly_score.mean(dim=1)
+            token_clip_anomaly = token_anomaly_score.mean(dim=1)
         else:
             weights = valid_mask.float()
-            clip_anomaly_score = (token_anomaly_score * weights).sum(dim=1) / weights.sum(dim=1).clamp(min=1.0)
+            token_clip_anomaly = (token_anomaly_score * weights).sum(dim=1) / weights.sum(dim=1).clamp(min=1.0)
 
-        clip_anomaly_score = 0.5 * clip_anomaly_score + 0.5 * unified_anomaly_score(
-            normality=clip_scores["normality_score"],
+        clip_boundary_score = unified_anomaly_score(
+            normality=clip_normality,
             abnormality=clip_abnormality,
-            manifold_residual=pooled_manifold.residual,
-            evolution_score=temporal_outputs["evolution_score"],
-            alpha=float(score_cfg["alpha"]),
-            beta=float(score_cfg["beta"]),
-            gamma=float(score_cfg["gamma"]),
+            manifold_residual=clip_manifold_residual,
+            evolution_score=clip_evolution_score,
+            alpha=float(score_cfg.get("alpha", 0.0)),
+            beta=float(score_cfg.get("beta", 0.0)),
+            gamma=float(score_cfg.get("gamma", 0.0)),
             delta=float(score_cfg.get("delta", 0.0)),
+            boundary_residual=boundary_outputs.clip_boundary_residual,
+            boundary_overflow=boundary_outputs.clip_boundary_overflow,
+            transport_error=boundary_outputs.clip_transport_error,
+            chart_switch=boundary_outputs.clip_chart_switch,
+            eta=float(score_cfg.get("eta", 0.0)),
+            theta=float(score_cfg.get("theta", 0.0)),
+            iota=float(score_cfg.get("iota", 0.0)),
+            kappa=float(score_cfg.get("kappa", 0.0)),
         )
+        clip_anomaly_score = 0.5 * token_clip_anomaly + 0.5 * clip_boundary_score
 
         return {
             "encoded_frames": encoded_frames,
@@ -188,15 +237,37 @@ class VideoAnomalyModel(nn.Module):
             "hard_assignment": token_scores["hard_assignment"].reshape(batch_size, clip_len, -1),
             "soft_assignment": token_scores["soft_assignment"].reshape(batch_size, clip_len, -1),
             "clip_soft_assignment": clip_scores["soft_assignment"],
+            "boundary_assignment": boundary_outputs.assignment,
+            "boundary_hard_assignment": boundary_outputs.hard_assignment,
+            "tangent_coordinates": boundary_outputs.tangent_coordinates,
+            "boundary_projection": boundary_outputs.projection,
             "token_normality_score": token_normality,
-            "clip_normality_score": clip_scores["normality_score"],
+            "clip_normality_score": clip_normality,
             "token_abnormality_score": token_abnormality,
             "clip_abnormality_score": clip_abnormality,
-            "token_manifold_residual": token_manifold.residual.reshape(batch_size, clip_len),
-            "clip_manifold_residual": pooled_manifold.residual,
+            "token_manifold_residual": token_manifold_residual,
+            "clip_manifold_residual": clip_manifold_residual,
             "laplacian_penalty": pooled_manifold.laplacian_penalty.mean(),
-            "token_evolution_score": evolution_token_score,
-            "clip_evolution_score": temporal_outputs["evolution_score"],
+            "token_evolution_score": token_evolution_score,
+            "clip_evolution_score": clip_evolution_score,
+            "token_boundary_residual": boundary_outputs.token_boundary_residual,
+            "clip_boundary_residual": boundary_outputs.clip_boundary_residual,
+            "token_boundary_overflow": boundary_outputs.token_boundary_overflow,
+            "clip_boundary_overflow": boundary_outputs.clip_boundary_overflow,
+            "token_transport_error": boundary_outputs.token_transport_error,
+            "clip_transport_error": boundary_outputs.clip_transport_error,
+            "token_chart_switch": boundary_outputs.token_chart_switch,
+            "clip_chart_switch": boundary_outputs.clip_chart_switch,
+            "assignment_entropy": boundary_outputs.assignment_entropy,
+            "chart_diversity": boundary_outputs.chart_diversity,
+            "boundary_pair_valid_mask": boundary_outputs.pair_valid_mask,
+            "token_prototype_residual": boundary_outputs.token_boundary_residual,
+            "clip_prototype_residual": boundary_outputs.clip_boundary_residual,
+            "prototype_diversity": boundary_outputs.chart_diversity,
+            "token_prediction_error": boundary_outputs.token_transport_error,
+            "clip_prediction_error": boundary_outputs.clip_transport_error,
+            "prediction_pair_valid_mask": boundary_outputs.pair_valid_mask,
+            "predicted_tokens": boundary_outputs.projection,
             "frame_anomaly_score": token_anomaly_score,
             "clip_anomaly_score": clip_anomaly_score,
             "state_tokens": temporal_outputs["state_tokens"],

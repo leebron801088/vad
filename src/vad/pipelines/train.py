@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import argparse
+import shutil
+from copy import deepcopy
 from pathlib import Path
 
 import torch
@@ -22,6 +24,23 @@ def resolve_device(config: dict) -> torch.device:
     return torch.device("cpu")
 
 
+def apply_dry_run_overrides(config: dict) -> dict:
+    """Force dry-runs to use offline-safe and memory-safe settings."""
+
+    runtime_config = deepcopy(config)
+    runtime_config["device"] = "cpu"
+    clip_cfg = runtime_config.setdefault("model", {}).setdefault("clip", {})
+    clip_cfg["backend"] = "dummy"
+    clip_cfg["pretrained"] = None
+    clip_cfg["embed_dim"] = min(int(clip_cfg.get("embed_dim", runtime_config["dataset"]["feature_dim"])), 128)
+    adapter_cfg = runtime_config.setdefault("model", {}).setdefault("adapter", {})
+    adapter_cfg["hidden_dim"] = min(int(adapter_cfg.get("hidden_dim", 256)), 256)
+    boundary_cfg = runtime_config.setdefault("model", {}).setdefault("boundary", {})
+    boundary_cfg["num_charts"] = min(int(boundary_cfg.get("num_charts", 8)), 6)
+    boundary_cfg["tangent_dim"] = min(int(boundary_cfg.get("tangent_dim", 32)), 32)
+    return runtime_config
+
+
 def parse_args() -> argparse.Namespace:
     """Parse CLI arguments."""
 
@@ -36,7 +55,19 @@ def parse_args() -> argparse.Namespace:
             "<output_dir>/checkpoints/last.pt when available."
         ),
     )
+    parser.add_argument(
+        "--reset-output",
+        action="store_true",
+        help="Delete existing output_dir contents before starting a fresh training run.",
+    )
     return parser.parse_args()
+
+
+def reset_output_dir(output_dir: Path) -> None:
+    """Remove stale logs, checkpoints, and tensorboard files for a clean run."""
+
+    if output_dir.exists():
+        shutil.rmtree(output_dir)
 
 
 def main() -> None:
@@ -44,11 +75,15 @@ def main() -> None:
 
     args = parse_args()
     config = load_config(args.config)
+    if args.dry_run:
+        config = apply_dry_run_overrides(config)
     seed_everything(int(config["seed"]))
     output_dir = Path(config["output_dir"])
+    if args.reset_output or bool(config.get("logging", {}).get("reset_output_dir", False)):
+        reset_output_dir(output_dir)
     output_dir.mkdir(parents=True, exist_ok=True)
     dump_config(config, output_dir / "resolved_config.yaml")
-    logger = setup_logger("vad.train", output_dir=output_dir)
+    logger = setup_logger("vad.train", output_dir=output_dir, overwrite=True)
 
     normal_prompts = load_prompt_file(config["text"]["normal_prompts"]).prompts
     abnormal_prompts = load_prompt_file(config["text"]["abnormal_prompts"]).prompts

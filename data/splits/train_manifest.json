@@ -1,0 +1,2972 @@
+[
+  {
+    "video_id": "01_001",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_001",
+    "num_frames": 764,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_002",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_002",
+    "num_frames": 481,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_003",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_003",
+    "num_frames": 768,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_004",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_004",
+    "num_frames": 769,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_005",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_005",
+    "num_frames": 673,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_006",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_006",
+    "num_frames": 505,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_007",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_007",
+    "num_frames": 577,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_008",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_008",
+    "num_frames": 1009,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_009",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_009",
+    "num_frames": 859,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_010",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_010",
+    "num_frames": 860,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_011",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_011",
+    "num_frames": 737,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_012",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_012",
+    "num_frames": 737,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_013",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_013",
+    "num_frames": 737,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_014",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_014",
+    "num_frames": 737,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_015",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_015",
+    "num_frames": 739,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_016",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_016",
+    "num_frames": 601,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_017",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_017",
+    "num_frames": 840,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_018",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_018",
+    "num_frames": 841,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_019",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_019",
+    "num_frames": 577,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_020",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_020",
+    "num_frames": 817,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_021",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_021",
+    "num_frames": 1009,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_022",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_022",
+    "num_frames": 481,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_023",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_023",
+    "num_frames": 1297,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_024",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_024",
+    "num_frames": 673,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_025",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_025",
+    "num_frames": 763,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_026",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_026",
+    "num_frames": 735,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_027",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_027",
+    "num_frames": 943,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_028",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_028",
+    "num_frames": 944,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_029",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_029",
+    "num_frames": 967,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_030",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_030",
+    "num_frames": 968,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_031",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_031",
+    "num_frames": 471,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_032",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_032",
+    "num_frames": 1191,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_033",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_033",
+    "num_frames": 889,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_034",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_034",
+    "num_frames": 889,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_035",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_035",
+    "num_frames": 817,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_036",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_036",
+    "num_frames": 471,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_037",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_037",
+    "num_frames": 831,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_038",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_038",
+    "num_frames": 481,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_039",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_039",
+    "num_frames": 961,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_040",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_040",
+    "num_frames": 1167,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_041",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_041",
+    "num_frames": 877,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_042",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_042",
+    "num_frames": 877,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_043",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_043",
+    "num_frames": 877,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_044",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_044",
+    "num_frames": 457,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_045",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_045",
+    "num_frames": 601,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_046",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_046",
+    "num_frames": 1057,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_047",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_047",
+    "num_frames": 1056,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_048",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_048",
+    "num_frames": 1057,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_049",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_049",
+    "num_frames": 804,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_050",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_050",
+    "num_frames": 805,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_051",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_051",
+    "num_frames": 961,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_052",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_052",
+    "num_frames": 961,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_053",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_053",
+    "num_frames": 1105,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_054",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_054",
+    "num_frames": 1057,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_055",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_055",
+    "num_frames": 721,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_056",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_056",
+    "num_frames": 1009,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_057",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_057",
+    "num_frames": 733,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_058",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_058",
+    "num_frames": 733,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_059",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_059",
+    "num_frames": 733,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_060",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_060",
+    "num_frames": 577,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_061",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_061",
+    "num_frames": 889,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_062",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_062",
+    "num_frames": 745,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_063",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_063",
+    "num_frames": 1369,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_064",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_064",
+    "num_frames": 649,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_065",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_065",
+    "num_frames": 615,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_066",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_066",
+    "num_frames": 1383,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_067",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_067",
+    "num_frames": 1383,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_068",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_068",
+    "num_frames": 1023,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_069",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_069",
+    "num_frames": 1225,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_070",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_070",
+    "num_frames": 1047,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_071",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_071",
+    "num_frames": 1051,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_072",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_072",
+    "num_frames": 1052,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_073",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_073",
+    "num_frames": 1039,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_074",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_074",
+    "num_frames": 1040,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_075",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_075",
+    "num_frames": 567,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_076",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_076",
+    "num_frames": 553,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_077",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_077",
+    "num_frames": 697,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_078",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_078",
+    "num_frames": 1033,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_079",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_079",
+    "num_frames": 711,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_080",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_080",
+    "num_frames": 787,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_081",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_081",
+    "num_frames": 788,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_082",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_082",
+    "num_frames": 807,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "01_083",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/01_083",
+    "num_frames": 889,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "02_001",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/02_001",
+    "num_frames": 907,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "02_002",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/02_002",
+    "num_frames": 908,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "02_003",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/02_003",
+    "num_frames": 735,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "02_004",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/02_004",
+    "num_frames": 1431,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "02_005",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/02_005",
+    "num_frames": 361,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "02_006",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/02_006",
+    "num_frames": 450,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "02_007",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/02_007",
+    "num_frames": 300,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "02_008",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/02_008",
+    "num_frames": 300,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "02_009",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/02_009",
+    "num_frames": 600,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "02_010",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/02_010",
+    "num_frames": 325,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "02_011",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/02_011",
+    "num_frames": 275,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "02_012",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/02_012",
+    "num_frames": 225,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "02_013",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/02_013",
+    "num_frames": 575,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "02_014",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/02_014",
+    "num_frames": 250,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "02_015",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/02_015",
+    "num_frames": 200,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "03_001",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/03_001",
+    "num_frames": 325,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "03_002",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/03_002",
+    "num_frames": 400,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "03_003",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/03_003",
+    "num_frames": 350,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "03_004",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/03_004",
+    "num_frames": 525,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "03_005",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/03_005",
+    "num_frames": 425,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "03_006",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/03_006",
+    "num_frames": 275,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "04_001",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/04_001",
+    "num_frames": 575,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "04_002",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/04_002",
+    "num_frames": 912,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "04_003",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/04_003",
+    "num_frames": 913,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "04_004",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/04_004",
+    "num_frames": 865,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "04_005",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/04_005",
+    "num_frames": 975,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "04_006",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/04_006",
+    "num_frames": 327,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "04_007",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/04_007",
+    "num_frames": 425,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "04_008",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/04_008",
+    "num_frames": 1700,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "04_009",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/04_009",
+    "num_frames": 2325,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "04_010",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/04_010",
+    "num_frames": 350,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "04_011",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/04_011",
+    "num_frames": 550,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "04_012",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/04_012",
+    "num_frames": 950,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "04_013",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/04_013",
+    "num_frames": 450,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "04_014",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/04_014",
+    "num_frames": 625,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "04_015",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/04_015",
+    "num_frames": 375,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "04_016",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/04_016",
+    "num_frames": 325,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "04_017",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/04_017",
+    "num_frames": 500,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "04_018",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/04_018",
+    "num_frames": 648,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "04_019",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/04_019",
+    "num_frames": 725,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "04_020",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/04_020",
+    "num_frames": 550,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_001",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_001",
+    "num_frames": 841,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_002",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_002",
+    "num_frames": 769,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_003",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_003",
+    "num_frames": 1273,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_004",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_004",
+    "num_frames": 601,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_005",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_005",
+    "num_frames": 625,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_006",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_006",
+    "num_frames": 1057,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_007",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_007",
+    "num_frames": 745,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_008",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_008",
+    "num_frames": 481,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_009",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_009",
+    "num_frames": 865,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_010",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_010",
+    "num_frames": 1249,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_011",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_011",
+    "num_frames": 816,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_012",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_012",
+    "num_frames": 816,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_013",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_013",
+    "num_frames": 817,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_014",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_014",
+    "num_frames": 865,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_015",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_015",
+    "num_frames": 1417,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_016",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_016",
+    "num_frames": 553,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_017",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_017",
+    "num_frames": 808,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_018",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_018",
+    "num_frames": 808,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_019",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_019",
+    "num_frames": 809,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_020",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_020",
+    "num_frames": 1321,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_021",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_021",
+    "num_frames": 1057,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_022",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_022",
+    "num_frames": 732,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_023",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_023",
+    "num_frames": 733,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_024",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_024",
+    "num_frames": 732,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_025",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_025",
+    "num_frames": 733,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_026",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_026",
+    "num_frames": 505,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_027",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_027",
+    "num_frames": 841,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_028",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_028",
+    "num_frames": 876,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_029",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_029",
+    "num_frames": 877,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_030",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_030",
+    "num_frames": 553,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_031",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_031",
+    "num_frames": 1201,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_032",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_032",
+    "num_frames": 769,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_033",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_033",
+    "num_frames": 1177,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_034",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_034",
+    "num_frames": 961,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_035",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_035",
+    "num_frames": 1345,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_036",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_036",
+    "num_frames": 1020,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_037",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_037",
+    "num_frames": 1021,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_038",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_038",
+    "num_frames": 481,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_039",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_039",
+    "num_frames": 244,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_040",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_040",
+    "num_frames": 780,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_041",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_041",
+    "num_frames": 780,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_042",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_042",
+    "num_frames": 781,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_043",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_043",
+    "num_frames": 768,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_044",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_044",
+    "num_frames": 768,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_045",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_045",
+    "num_frames": 768,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_046",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_046",
+    "num_frames": 768,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_047",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_047",
+    "num_frames": 738,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_048",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_048",
+    "num_frames": 738,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_049",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_049",
+    "num_frames": 738,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_050",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_050",
+    "num_frames": 739,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_051",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_051",
+    "num_frames": 720,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_052",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_052",
+    "num_frames": 721,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_053",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_053",
+    "num_frames": 737,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_054",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_054",
+    "num_frames": 737,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_055",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_055",
+    "num_frames": 737,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_056",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_056",
+    "num_frames": 737,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_057",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_057",
+    "num_frames": 737,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_058",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_058",
+    "num_frames": 737,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_059",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_059",
+    "num_frames": 739,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_060",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_060",
+    "num_frames": 99,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_061",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_061",
+    "num_frames": 1068,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_062",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_062",
+    "num_frames": 1069,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_063",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_063",
+    "num_frames": 1273,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_064",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_064",
+    "num_frames": 481,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_065",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_065",
+    "num_frames": 1033,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "05_066",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/05_066",
+    "num_frames": 721,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "06_001",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/06_001",
+    "num_frames": 763,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "06_002",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/06_002",
+    "num_frames": 764,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "06_003",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/06_003",
+    "num_frames": 1023,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "06_004",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/06_004",
+    "num_frames": 471,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "06_005",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/06_005",
+    "num_frames": 725,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "06_006",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/06_006",
+    "num_frames": 725,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "06_007",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/06_007",
+    "num_frames": 725,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "06_008",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/06_008",
+    "num_frames": 1119,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "06_009",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/06_009",
+    "num_frames": 399,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "06_010",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/06_010",
+    "num_frames": 255,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "06_011",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/06_011",
+    "num_frames": 255,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "06_012",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/06_012",
+    "num_frames": 615,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "06_013",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/06_013",
+    "num_frames": 845,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "06_014",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/06_014",
+    "num_frames": 845,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "06_015",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/06_015",
+    "num_frames": 845,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "06_016",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/06_016",
+    "num_frames": 722,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "06_017",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/06_017",
+    "num_frames": 722,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "06_018",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/06_018",
+    "num_frames": 722,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "06_019",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/06_019",
+    "num_frames": 722,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "06_020",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/06_020",
+    "num_frames": 722,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "06_021",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/06_021",
+    "num_frames": 722,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "06_022",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/06_022",
+    "num_frames": 723,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "06_023",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/06_023",
+    "num_frames": 1143,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "06_024",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/06_024",
+    "num_frames": 567,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "06_025",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/06_025",
+    "num_frames": 1023,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "06_026",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/06_026",
+    "num_frames": 1335,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "06_027",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/06_027",
+    "num_frames": 753,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "06_028",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/06_028",
+    "num_frames": 753,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "06_029",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/06_029",
+    "num_frames": 753,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "06_030",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/06_030",
+    "num_frames": 756,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "07_001",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/07_001",
+    "num_frames": 649,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "07_002",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/07_002",
+    "num_frames": 775,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "07_003",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/07_003",
+    "num_frames": 500,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "07_004",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/07_004",
+    "num_frames": 350,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "07_005",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/07_005",
+    "num_frames": 725,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "07_006",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/07_006",
+    "num_frames": 600,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "07_007",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/07_007",
+    "num_frames": 200,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "07_008",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/07_008",
+    "num_frames": 300,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_001",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_001",
+    "num_frames": 816,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_002",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_002",
+    "num_frames": 1297,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_003",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_003",
+    "num_frames": 768,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_004",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_004",
+    "num_frames": 769,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_005",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_005",
+    "num_frames": 769,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_006",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_006",
+    "num_frames": 784,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_007",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_007",
+    "num_frames": 784,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_008",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_008",
+    "num_frames": 785,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_009",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_009",
+    "num_frames": 1105,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_010",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_010",
+    "num_frames": 720,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_011",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_011",
+    "num_frames": 721,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_012",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_012",
+    "num_frames": 784,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_013",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_013",
+    "num_frames": 784,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_014",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_014",
+    "num_frames": 785,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_015",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_015",
+    "num_frames": 577,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_016",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_016",
+    "num_frames": 936,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_017",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_017",
+    "num_frames": 936,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_018",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_018",
+    "num_frames": 937,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_019",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_019",
+    "num_frames": 876,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_020",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_020",
+    "num_frames": 877,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_021",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_021",
+    "num_frames": 1321,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_022",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_022",
+    "num_frames": 816,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_023",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_023",
+    "num_frames": 817,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_024",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_024",
+    "num_frames": 744,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_025",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_025",
+    "num_frames": 745,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_026",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_026",
+    "num_frames": 1081,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_027",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_027",
+    "num_frames": 1369,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_028",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_028",
+    "num_frames": 1081,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_029",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_029",
+    "num_frames": 900,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_030",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_030",
+    "num_frames": 901,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_031",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_031",
+    "num_frames": 800,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_032",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_032",
+    "num_frames": 800,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_033",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_033",
+    "num_frames": 801,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_034",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_034",
+    "num_frames": 804,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_035",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_035",
+    "num_frames": 805,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_036",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_036",
+    "num_frames": 1153,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_037",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_037",
+    "num_frames": 1105,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_038",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_038",
+    "num_frames": 725,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_039",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_039",
+    "num_frames": 725,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_040",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_040",
+    "num_frames": 725,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_041",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_041",
+    "num_frames": 725,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_042",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_042",
+    "num_frames": 725,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_043",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_043",
+    "num_frames": 1177,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_044",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_044",
+    "num_frames": 797,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_045",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_045",
+    "num_frames": 797,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_046",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_046",
+    "num_frames": 797,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_047",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_047",
+    "num_frames": 797,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_048",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_048",
+    "num_frames": 797,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "08_049",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/08_049",
+    "num_frames": 1417,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "09_001",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/09_001",
+    "num_frames": 1407,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "09_002",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/09_002",
+    "num_frames": 831,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "09_003",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/09_003",
+    "num_frames": 519,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "09_004",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/09_004",
+    "num_frames": 1167,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "09_005",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/09_005",
+    "num_frames": 500,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "09_006",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/09_006",
+    "num_frames": 800,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "09_007",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/09_007",
+    "num_frames": 1575,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "09_008",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/09_008",
+    "num_frames": 750,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "09_009",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/09_009",
+    "num_frames": 1000,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "09_010",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/09_010",
+    "num_frames": 650,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "10_001",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/10_001",
+    "num_frames": 447,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "10_002",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/10_002",
+    "num_frames": 875,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "10_003",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/10_003",
+    "num_frames": 1450,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "10_004",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/10_004",
+    "num_frames": 1825,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "10_005",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/10_005",
+    "num_frames": 1850,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "10_006",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/10_006",
+    "num_frames": 725,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "10_007",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/10_007",
+    "num_frames": 800,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "10_008",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/10_008",
+    "num_frames": 1225,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "10_009",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/10_009",
+    "num_frames": 625,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "10_010",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/10_010",
+    "num_frames": 1100,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "10_011",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/10_011",
+    "num_frames": 775,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "11_001",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/11_001",
+    "num_frames": 550,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "11_002",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/11_002",
+    "num_frames": 1350,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "11_003",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/11_003",
+    "num_frames": 675,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "11_004",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/11_004",
+    "num_frames": 250,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "11_005",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/11_005",
+    "num_frames": 1100,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "11_006",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/11_006",
+    "num_frames": 550,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "11_007",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/11_007",
+    "num_frames": 475,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "11_008",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/11_008",
+    "num_frames": 625,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "11_009",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/11_009",
+    "num_frames": 1800,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "11_010",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/11_010",
+    "num_frames": 525,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "12_001",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/12_001",
+    "num_frames": 425,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "12_002",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/12_002",
+    "num_frames": 750,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "12_003",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/12_003",
+    "num_frames": 725,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "12_004",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/12_004",
+    "num_frames": 1075,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "12_005",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/12_005",
+    "num_frames": 1175,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "12_006",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/12_006",
+    "num_frames": 875,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "12_007",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/12_007",
+    "num_frames": 850,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "12_008",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/12_008",
+    "num_frames": 725,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "12_009",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/12_009",
+    "num_frames": 900,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "12_010",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/12_010",
+    "num_frames": 1396,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "12_011",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/12_011",
+    "num_frames": 1650,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "12_012",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/12_012",
+    "num_frames": 625,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "12_013",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/12_013",
+    "num_frames": 4169,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "12_014",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/12_014",
+    "num_frames": 4119,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "12_015",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/12_015",
+    "num_frames": 1050,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "13_001",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/13_001",
+    "num_frames": 601,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "13_002",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/13_002",
+    "num_frames": 649,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "13_003",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/13_003",
+    "num_frames": 649,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "13_004",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/13_004",
+    "num_frames": 937,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "13_005",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/13_005",
+    "num_frames": 385,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "13_006",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/13_006",
+    "num_frames": 457,
+    "is_normal": true,
+    "label_path": null
+  },
+  {
+    "video_id": "13_007",
+    "subset": "train",
+    "input_type": "frames",
+    "frame_dir": "/root/autodl-tmp/shanghaitech/training/frames/13_007",
+    "num_frames": 1105,
+    "is_normal": true,
+    "label_path": null
+  }
+]

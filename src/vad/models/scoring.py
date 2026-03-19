@@ -67,10 +67,35 @@ def unified_anomaly_score(
     beta: float,
     gamma: float,
     delta: float,
+    prototype_residual: torch.Tensor | None = None,
+    prediction_error: torch.Tensor | None = None,
+    epsilon: float = 0.0,
+    zeta: float = 0.0,
+    boundary_residual: torch.Tensor | None = None,
+    boundary_overflow: torch.Tensor | None = None,
+    transport_error: torch.Tensor | None = None,
+    chart_switch: torch.Tensor | None = None,
+    eta: float = 0.0,
+    theta: float = 0.0,
+    iota: float = 0.0,
+    kappa: float = 0.0,
 ) -> torch.Tensor:
-    """Combine semantic and temporal terms into the final anomaly score."""
+    """Combine semantic, geometric, and temporal terms into a final anomaly score."""
 
-    return alpha * (1.0 - normality) + beta * abnormality + gamma * manifold_residual + delta * evolution_score
+    score = alpha * (1.0 - normality) + beta * abnormality + gamma * manifold_residual + delta * evolution_score
+    if prototype_residual is not None:
+        score = score + epsilon * prototype_residual
+    if prediction_error is not None:
+        score = score + zeta * prediction_error
+    if boundary_residual is not None:
+        score = score + eta * boundary_residual
+    if boundary_overflow is not None:
+        score = score + theta * boundary_overflow
+    if transport_error is not None:
+        score = score + iota * transport_error
+    if chart_switch is not None:
+        score = score + kappa * chart_switch
+    return score
 
 
 class SemanticScorer:

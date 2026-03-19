@@ -1,5 +1,5 @@
 seed: 42
-device: cpu
+device: cuda
 output_dir: outputs/shanghaitech_train
 
 dry_run:
@@ -11,7 +11,7 @@ dry_run:
 
 dataset:
   name: shanghaitech
-  root: /path/to/shanghaitech
+  root: /root/autodl-tmp/shanghaitech
   input_type: frames
   train_split_file: data/splits/train_manifest.json
   test_split_file: data/splits/test_manifest.json
@@ -41,6 +41,9 @@ model:
     embed_dim: 512
     freeze_visual: true
     freeze_text: true
+  adapter:
+    hidden_dim: 1024
+    dropout: 0.1
   temporal:
     type: event_evolution
     num_layers: 2
@@ -52,34 +55,81 @@ model:
     method: weighted_anchor_reconstruction
     k: 5
     temperature: 0.07
+  boundary:
+    num_charts: 24
+    tangent_dim: 96
+    assignment_temperature: 0.12
+    radius_init: 1.15
+    chart_momentum: 0.97
+    diversity_margin: 0.12
   scoring:
     topk: 5
     soft_topk_temperature: 0.07
-    alpha: 1.0
-    beta: 0.5
-    gamma: 0.25
-    delta: 0.1
+    alpha: 0.08
+    beta: 0.04
+    gamma: 0.04
+    delta: 0.08
+    eta: 1.25
+    theta: 0.95
+    iota: 0.85
+    kappa: 0.35
+    epsilon: 0.0
+    zeta: 0.0
 
 losses:
   contrastive:
-    enabled: true
+    enabled: false
     weight: 1.0
     temperature: 0.07
   soft_topk:
-    enabled: true
+    enabled: false
     weight: 0.5
     temperature: 0.07
+  normality:
+    enabled: true
+    weight: 0.20
+    token_weight: 0.5
+  separation:
+    enabled: true
+    weight: 0.25
+    margin: 0.2
+    token_weight: 0.5
+  boundary:
+    enabled: true
+    weight: 1.5
+    token_weight: 0.7
+    overflow_weight: 0.9
+    diversity_weight: 0.1
+    entropy_weight: 0.02
+  transport:
+    enabled: true
+    weight: 0.9
+    token_weight: 0.6
+    switch_weight: 0.3
+  prototype:
+    enabled: false
+    weight: 0.0
+    token_weight: 0.5
+    diversity_weight: 0.1
+  prediction:
+    enabled: false
+    weight: 0.0
+    token_weight: 0.5
+  anomaly_suppression:
+    enabled: true
+    weight: 0.10
+    token_weight: 0.5
   abnormal_repulsion:
     enabled: true
-    weight: 0.2
+    weight: 0.08
     margin: 0.1
   manifold:
     enabled: true
-    weight: 0.1
+    weight: 0.05
     laplacian_weight: 0.1
   temporal_consistency:
     enabled: true
-    weight: 0.1
+    weight: 0.05
     branch_alignment_weight: 0.5
 
 optimizer:
@@ -101,6 +151,8 @@ training:
 evaluation:
   batch_size: 2
   num_workers: 2
+  smooth_window: 9
+  normalize_per_video: true
 
 inference:
   checkpoint: outputs/shanghaitech_train/checkpoints/best.pt
@@ -108,3 +160,4 @@ inference:
 
 logging:
   tensorboard: true
+  reset_output_dir: false
